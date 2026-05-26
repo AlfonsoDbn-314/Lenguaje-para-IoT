@@ -1,0 +1,6 @@
+numero temp = leerTemperatura();
+booleano activo = temp + 10;
+
+if temp then {
+    encender(luz);
+}

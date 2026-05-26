@@ -1,0 +1,2 @@
+sensor temp = leerTemperatura();
+numero limite = 30 @ 2;

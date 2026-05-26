@@ -1,0 +1,17 @@
+// Programa valido: control automatico de temperatura y movimiento.
+actuador ventilador;
+sensor temp = leerTemperatura();
+numero humedad = leerHumedad();
+booleano hayMovimiento = movimientoDetectado();
+
+if temp > 30 then {
+    encenderVentilador();
+    encender(ventilador);
+} else {
+    apagarVentilador();
+    apagar(ventilador);
+}
+
+cuando hayMovimiento and humedad < 80 then {
+    activarAlarma();
+}

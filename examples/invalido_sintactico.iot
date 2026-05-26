@@ -1,0 +1,2 @@
+sensor temp = leerTemperatura()
+if temp > 30 then encenderVentilador();
